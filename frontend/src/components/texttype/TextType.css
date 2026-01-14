@@ -1,0 +1,31 @@
+.text-type {
+  display: inline-block;
+  white-space: pre-wrap;
+  font-size: 14px;
+}
+
+.text-type__cursor {
+  margin-left: 0.25rem;
+  display: inline-block;
+  opacity: 1;
+  color: #4ecdc4;
+  font-size: 14px;
+  animation: blink 1s infinite;
+}
+
+.text-type__cursor--hidden {
+  display: none;
+}
+
+@keyframes blink {
+
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
